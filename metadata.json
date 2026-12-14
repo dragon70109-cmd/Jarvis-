@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS — Personal AI Command & Voice OS",
+  "description": "Futuristic voice-controlled AI assistant with continuous natural conversation, low-power Hey Jarvis wake-word architecture, emotional Stark-inspired voice synthesis, smart device & phone control, and AI scammer call defense.",
+  "requestFramePermissions": ["microphone", "camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
